@@ -401,3 +401,14 @@ absent-identity decoding, and rejection of malformed producer tokens. Changes
 to this contract require consumer record-adoption checks as well as the domain
 adapter's actual measured-producer gate; neither proof substitutes for process
 qualification.
+
+## Exact FileSystem Floor Adoption
+
+The manifest adopts CircuiteFoundation `c952ac5` without changing this package's
+production source, policy schemas or qualification authority. The existing local
+reader continues to acquire known identities through bounded `ArtifactAccessing`
+verification and awaits typed session/root termination. Focused reader and actual
+CLI evidence cover exact reload, missing/tampered bytes and purpose-policy refusal.
+CircuiteFoundation owns unknown-identity discovery and its Darwin/Linux backend
+proofs; ToolQualification does not add or execute discovery. Prior qualification
+proofs remain valid where their policy and reconstruction premises are unchanged.
