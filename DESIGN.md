@@ -3,7 +3,7 @@
 ## Purpose and Scope
 
 This is the package design authority for the existing qualification library and
-its headless CLI. Parent: [LSI](../DESIGN.md). Domain execution and physical-model
+its headless CLI. Parent: [LSI](../../DESIGN.md). Domain execution and physical-model
 interpretation remain outside this package; no new policy service or execution
 wrapper is introduced by the case-bound qualification contract below.
 
@@ -91,10 +91,10 @@ contract for another package.
 
 | Design | Relationship | Contract Used | Summary | Cautions |
 |---|---|---|---|---|
-| [LSI](../DESIGN.md) | parent | Process evidence and domain ownership | System composition | Library availability is not process qualification |
-| [CoreSpice](../CoreSpice/DESIGN.md) | coordinates with | Actual selected model and simulation evidence | Domain-generated observations | Model equations and extraction criteria remain domain-owned |
-| [Xcircuite](../Xcircuite/Sources/Xcircuite/DESIGN.md) | used by | Evidence building, validation and retained references | Flow and artifact composition | Preserve all referenced inputs and original outputs |
-| [ReleaseEngine](../ReleaseEngine/DESIGN.md) | used by | Validated process qualification scope | Separate release authorization | Human approval cannot replace missing execution evidence |
+| [LSI](../../DESIGN.md) | parent | Process evidence and domain ownership | System composition | Library availability is not process qualification |
+| [CoreSpice](../../Products/CoreSpice/DESIGN.md) | coordinates with | Actual selected model and simulation evidence | Domain-generated observations | Model equations and extraction criteria remain domain-owned |
+| [Xcircuite](../../Platform/Xcircuite/Sources/Xcircuite/DESIGN.md) | used by | Evidence building, validation and retained references | Flow and artifact composition | Preserve all referenced inputs and original outputs |
+| [ReleaseEngine](../../Products/ReleaseEngine/DESIGN.md) | used by | Validated process qualification scope | Separate release authorization | Human approval cannot replace missing execution evidence |
 
 ## Contracts and Invariants
 
