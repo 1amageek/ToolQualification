@@ -404,7 +404,7 @@ qualification.
 
 ## Exact FileSystem Floor Adoption
 
-The manifest adopts CircuiteFoundation `c952ac5` without changing this package's
+The earlier local adoption used CircuiteFoundation `c952ac5` without changing this package's
 production source, policy schemas or qualification authority. The existing local
 reader continues to acquire known identities through bounded `ArtifactAccessing`
 verification and awaits typed session/root termination. Focused reader and actual
@@ -412,3 +412,47 @@ CLI evidence cover exact reload, missing/tampered bytes and purpose-policy refus
 CircuiteFoundation owns unknown-identity discovery and its Darwin/Linux backend
 proofs; ToolQualification does not add or execute discovery. Prior qualification
 proofs remain valid where their policy and reconstruction premises are unchanged.
+
+
+## Historical CoreSpice Released-OSDI Dependency Compatibility
+
+This release preserves the complete assessment/schema 3 source and
+tests from commit `4a2f804`, including independently pinned metric authority and
+explicit artifact-close failure. Its dependency changes to public Foundation
+exact `26.1018.0`, with the resolved graph binding `5f132c58209123433e0e479e1ea61096e46061ba`.
+This aligns CoreSpice with public swift-osdi `1.0.1` without removing required metrics
+or evidence contracts. Native macOS 27/Swift 6.4.0 verification is owned by the
+CoreSpice migration; it does not establish Linux or older-host execution.
+The historical local c952 dependency remains historical evidence rather than the
+new dependency authority. The owner authorized this compatibility release under
+the [MIT License](LICENSE). The stable `26.1018.0` tag identifies the exact public
+source; retained Native evidence does not qualify a domain tool or physical model.
+
+## Stable Foundation Compatibility Patch (26.1021.0)
+
+This source-only compatibility release changes the Foundation requirement to exact
+stable `26.1021.0`, binding `4d03b5a561c82a756aaf93860f657733371538dc`.
+Its additive managed-cost APIs do not replace the existing evidence factory,
+digest, schema, trust-policy or artifact ownership semantics used here.
+All ToolQualification production sources, tests, products and licenses remain
+identical to `601ff5933396be4ba62c77b8bb0502e2f601f159`.
+The old `26.1018.0` tag and its qualification receipts remain immutable.
+Fresh isolated dependency resolution, Native library/CLI tests and an independent
+exact-version consumer qualify this dependency boundary. Historical domain/model
+proofs remain scoped to their original inputs; this patch grants no new tool,
+model, corner or process qualification.
+
+
+## Stable Foundation Successor (26.1021.1)
+
+The source-only candidate requires exact CircuiteFoundation 26.1021.1 from its
+canonical public HTTPS repository. Its public tag binds 7b5ab9cfcd89eccd04e98fb8355bd8ed4d5596c3.
+Fresh canonical resolution must bind that same version and commit before local
+qualification. A direct revision is not a substitute. The SDK remains a sibling
+consumer rather than a dependency.
+
+All ToolQualification production/test/tool source, products, modes and licenses
+remain identical to public a72a86f54df23f772f201d2c7366fb1fd7ea8c6a. Native
+library/CLI and fresh public exact-version consumer gates own this dependency
+boundary. Unchanged domain/model evidence retains its original bindings; no new
+qualification is inferred. Existing tags, including 26.1021.0, remain immutable.
