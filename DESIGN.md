@@ -315,6 +315,12 @@ Legacy metric-bearing schemas without definition/policy bindings are refused.
 | CLI | Actual five-command executable consumes exact inventories, emits truthful refusals and records canonical output identities |
 | Consumers | Host and engine owners pin policy before execution, emit real metric definitions and adopt the new schemas before composed completion |
 
+The workspace CLI test uses the verified `toolqualification` executable
+supplied in `LSI_TOOLQUALIFICATION_EXECUTABLE`. Standalone runs retain
+`TOOLQUALIFICATION_EXECUTABLE_PATH` and the existing debug-product lookup
+when neither path is supplied. An unusable selected path fails the test
+before launch. Exercise the five commands and the missing-policy refusal.
+
 The domain owns metric meaning, units, extraction conditions and admissible
 operating domain. The application requirement owns the allowed error or circuit
 limit. A retained criterion identifies both authorities and its reference data;

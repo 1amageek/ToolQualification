@@ -18,13 +18,17 @@ struct ToolQualificationBuildProcessEvidenceCLITests {
             try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         }
         defer { if retainedRoot == nil { remove(directory) } }
-        var executable = URL(fileURLWithPath: CommandLine.arguments[0])
-        while executable.lastPathComponent != "debug" && executable.path != "/" {
-            executable.deleteLastPathComponent()
+        let executable: URL
+        if let path = environment["LSI_TOOLQUALIFICATION_EXECUTABLE"] ?? environment["TOOLQUALIFICATION_EXECUTABLE_PATH"] {
+            executable = URL(fileURLWithPath: path)
+        } else {
+            var directory = URL(fileURLWithPath: CommandLine.arguments[0])
+            while directory.lastPathComponent != "debug" && directory.path != "/" {
+                directory.deleteLastPathComponent()
+            }
+            executable = directory.appending(path: "toolqualification")
         }
-        executable.append(path: "toolqualification")
-        if let path = environment["TOOLQUALIFICATION_EXECUTABLE_PATH"] { executable = URL(fileURLWithPath: path) }
-        #expect(FileManager.default.isExecutableFile(atPath: executable.path))
+        try #require(FileManager.default.isExecutableFile(atPath: executable.path))
         let now = Date(timeIntervalSince1970: floor(Date().timeIntervalSince1970))
         let request = try makeRequest(now: now, root: directory, independent: true)
         let inventory = try ToolQualificationCLIArtifactFixture().writeQualificationDirectoryInventory(root: directory)
